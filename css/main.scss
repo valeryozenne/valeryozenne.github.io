@@ -161,8 +161,8 @@ nav {
   border-bottom: 1px solid $border;
   position: sticky;
   top: 0;
-  z-index: 100;
-  margin-bottom: 3rem;
+  z-index: 100;  
+  margin-bottom: 0.5rem;
 }
 
 .site-nav,
@@ -250,7 +250,7 @@ nav {
 .hero,
 .page-intro,
 .intro {
-  padding: 4rem 2rem 3rem;
+  padding: 1.5rem 3rem 2rem;
   border-bottom: 1px solid $border;
   background: $bg;
   position: relative;
@@ -272,8 +272,8 @@ nav {
 }
 
 .hero-inner {
-  max-width: 1050px;
-  margin: 0 auto;
+  max-width: 100%;     // AVANT: 1050px ou 95vw
+  margin: 0;           // AVANT: 0 auto — supprime le centrage
   position: relative;
   width: 100%;
   z-index: 1;
@@ -281,10 +281,11 @@ nav {
 
 // Ligne affiliation en haut
 .hero-tag {
-  font-size: 11px;
+  font-size: 13px;
   color: $text-dim;
   letter-spacing: 0.1em;
-  margin-bottom: 1.5rem;
+  margin-top: 1.0rem;
+  margin-bottom: 0.5rem;
 
   span { color: $green; }
 
@@ -309,7 +310,7 @@ h1 {
 .hero-title {
   font-size: 13px;
   color: $cyan;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.0rem;
   letter-spacing: 0.04em;
 }
 
@@ -906,11 +907,20 @@ footer {
 // OVERRIDE TAILLES — PAGE INDEX
 // ============================================================
 
-.hero-tag        { font-size: $font-size * 0.85; }
+.hero-tag        { font-size: $font-size ; }
 .hero-name       { font-size: $font-size * 2; }
 .hero-title      { font-size: $font-size; }
 .hero-bio        { font-size: $font-size; }
 .kw              { font-size: $font-size * 0.85; }
+
+
+.hero-intro {
+  font-size: $font-size * 1.25;
+  font-weight: 300;
+  line-height: 2;
+  text-align: justify;
+  margin-bottom: 2rem;
+}
 
 .section-header h2 { font-size: $font-size * 0.85; }
 
@@ -959,7 +969,7 @@ footer {
 
   .hero,
   .page-intro {
-    padding: 2.5rem 1rem 2rem;
+    padding: 1.5rem 1rem 2rem;
   }
 
   h1.hero-name,
@@ -983,3 +993,4 @@ footer {
     text-align: center;
   }
 }
+
