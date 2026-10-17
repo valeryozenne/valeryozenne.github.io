@@ -36,18 +36,17 @@ paragraphs:
     links: /microstructure/
 ---
 
-Je suis chargé de recherche au [CNRS](https://www.cnrs.fr/fr), et rattaché au [Centre de Résonance Magnétique des Systèmes Biologiques](https://www.rmsb.u-bordeaux.fr/fr/) à Bordeaux. 
 
-Mes travaux portent sur le développement de nouvelles méthodes d’imagerie thermique par IRM. Mon cœur de métier concerne le développement d’algorithmes de reconstruction ou de traitements d’images innovants pour transformer le signal brut IRM en information de température interprétable, le tout avec une contrainte de temps réel.
-
+<!--
 Mots clés:
 <div class="keywords">
   {% for skw in page.special_keywords %}
     <span class="kww">{{ skw }}</span>
   {% endfor %}
 </div>
+-->
 
-<br> 
+<br>
 
 <a href="https://translate.google.com/translate?sl=fr&tl=en&u={{ site.url }}{{ page.url }}" target="_blank">View the page in English 🇬🇧</a>
 
