@@ -44,6 +44,7 @@ Maxime Yon (2019-2021),
 
 ## Doctorants
 
+Charlotte Demeret (2026-2029),
 Nino Avetikovi (2024-2027), co-supervision with Jean-Luc Battaglia,  
 Ida Burger (2024-2027), co-supervision with Jean-Luc Battaglia,  
 Joao Magnus Bailuni de Bragança (2024-2025), co-supervision with Cesar Cunha Pacheco,  
@@ -52,6 +53,11 @@ Pierre Cabanis (2021-2024)
 
 ## Stagiaire (L3,M1,M2)
 
+Milou Odolphy (2027, Université, Bordeaux & Universiteit Twente),
+Leo Camu (2026, Université, Bordeaux), 
+Dylan Rene (2026, Université, Bordeaux), 
+Chakib Ifiss (2026, Université, Bordeaux), 
+Anouar Sakhi (2026, Université, Bordeaux), 
 Mathilde Arnoud (2026, Université, Bordeaux),   
 Eya Ben Amor (2026, ENSEIRB-MATMECA , Bordeaux),   
 Hippolyte Salles (2026, IMT Atlantique, Brest),   
