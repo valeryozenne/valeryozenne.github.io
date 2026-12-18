@@ -4,7 +4,7 @@ menutitle: HYPERTHERMIE
 permalink: /hyperthermie/
 ---
 
-# Thermoregulation and MR Thermometry
+# Thermorégulation et cartographie de champ thermique par IRM
 
 Mes travaux actuels explorent de nouvelles prises en charges environnementales et pharmacologiques du coup de chaleur. Pour atteindre ces objectifs, de nouvelles techniques IRM de cartographie thermique sans contact sont développées pour mesurer les changements de T°C faibles, lents et diffus au cours de longues périodes de stress thermique.
 

@@ -6,7 +6,7 @@ permalink: /thermoablation/
 
 ![alt text](../images/Personnalized-model.jpg)
 
-# Interventional MRI and MR Thermometry
+# IRM Interventionnelle et cartographie de champ thermique par IRM
 
 Mes travaux actuels proposent une refonte de l'imagerie de température en couplant la mesure expérimentale par IRM avec des modèles physiques thermiques afin d'augmenter la précision et de fournir au praticien des mesures de température inégalées en terme de résolution spatiale et temporelle. Ces courbes sont cruciales pour quantifier les marges d'ablation et aider à la décision lors de la procédure. Deux projets sont actuellement en cours et concerne 
 
