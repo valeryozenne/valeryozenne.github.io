@@ -5,7 +5,7 @@ title: "The team is presenting five abstracts at IHTC18"
 date: 2026-08-02
 categories: news
 ---
-We are presenting our work at [IHTC18](https://ihtc18.org/):
+We (Eber Dantas, Mariana de Melo Antunes, Ida Burgers, Joao Bailuni de Bragança, Jean-Luc Battaglia) are presenting five abstracts at [IHTC18](https://ihtc18.org/):
 
 * A COMPARISON OF HEAT TRANSFER MODELS FOR THE SOLUTION OF AN INVERSE PROBLEM TO MITIGATE THE DEVICE ARTIFACT IN MAGNETIC RESONANCE THERMOMETRY. #0701
 

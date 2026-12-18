@@ -5,7 +5,7 @@ title: "The team is presenting five abstracts at IMRI2026"
 date: 2026-10-08
 categories: news
 ---
-We are presenting our work at [IMRI2026](https://imri2026.org/):
+We are presenting five abstracts at [IMRI2026](https://imri2026.org/):
 
 Program is accessible at this [link](https://imri2026.org/program/)
 
